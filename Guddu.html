@@ -1,0 +1,374 @@
+12.24 11:43 AM
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rudra Enterprises | Construction & Civil Works</title>
+    <meta name="description" content="Rudra Enterprises, led by Birwal Kumar Yadav, offers professional building construction, renovation and civil engineering services.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f6f8;
+            color: #222;
+            line-height: 1.6;
+        }
+        header {
+            background: #101c2c;
+            color: white;
+            padding: 18px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: #ffae35;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 15px;
+        }
+        nav a:hover {
+            color: #ffae35;
+        }
+        .hero {
+            min-height: 550px;
+            display: flex;
+            align-items: center;
+            padding: 70px 8%;
+            color: white;
+            background:
+                linear-gradient(rgba(10,20,35,.75), rgba(10,20,35,.75)),
+                url("https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1600&q=80")
+                center/cover;
+        }
+        .hero-content {
+            max-width: 700px;
+        }
+        .hero h1 {
+            font-size: 50px;
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+        .hero h1 span {
+            color: #ffae35;
+        }
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 30px;
+            color: #e0e0e0;
+        }
+        .btn {
+            display: inline-block;
+            padding: 13px 25px;
+            background: #ffae35;
+            color: #101c2c;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            margin-right: 10px;
+            transition: .3s;
+        }
+        .btn:hover {
+            background: #fff;
+            transform: translateY(-3px);
+        }
+        section {
+            padding: 75px 8%;
+        }
+        .section-title {
+            text-align: center;
+            font-size: 34px;
+            margin-bottom: 15px;
+            color: #101c2c;
+        }
+        .section-subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 45px;
+        }
+        .about {
+            display: flex;
+            gap: 40px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .about-text {
+            flex: 1;
+            min-width: 280px;
+        }
+        .about-text h2 {
+            font-size: 32px;
+            margin-bottom: 20px;
+            color: #101c2c;
+        }
+        .about-text p {
+            color: #555;
+            margin-bottom: 15px;
+        }
+        .about-image {
+            flex: 1;
+            min-width: 280px;
+        }
+        .about-image img {
+            width: 100%;
+            border-radius: 10px;
+        }
+        .services {
+            background: #e9edf2;
+        }
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 25px;
+        }
+        .service-card {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,.06);
+            transition: .3s;
+        }
+        .service-card:hover {
+            transform: translateY(-7px);
+        }
+        .service-card .icon {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+        .service-card h3 {
+            color: #101c2c;
+            margin-bottom: 12px;
+        }
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .project {
+            overflow: hidden;
+            border-radius: 10px;
+            background: white;
+            box-shadow: 0 5px 20px rgba(0,0,0,.08);
+        }
+        .project img {
+            width: 100%;
+            height: 230px;
+            object-fit: cover;
+            transition: .4s;
+        }
+        .project:hover img {
+            transform: scale(1.05);
+        }
+        .project h3 {
+            padding: 15px;
+            color: #101c2c;
+        }
+        .contact {
+            background: #101c2c;
+            color: white;
+            text-align: center;
+        }
+        .contact .section-title {
+            color: white;
+        }
+        .contact p {
+            margin: 12px 0;
+            color: #ddd;
+        }
+        .contact-box {
+            max-width: 600px;
+            margin: auto;
+        }
+        footer {
+            background: #08111d;
+            color: #bbb;
+            padding: 20px;
+            text-align: center;
+            font-size: 14px;
+        }
+        .whatsapp {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #25D366;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 14px 20px;
+            border-radius: 50px;
+            box-shadow: 0 4px 15px rgba(0,0,0,.25);
+            z-index: 100;
+        }
+        @media(max-width: 768px) {
+            header {
+                justify-content: center;
+                gap: 15px;
+            }
+            nav {
+                text-align: center;
+            }
+            nav a {
+                margin: 0 8px;
+                font-size: 13px;
+            }
+            .hero h1 {
+                font-size: 36px;
+            }
+            .hero {
+                min-height: 450px;
+            }
+            section {
+                padding: 55px 6%;
+            }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="logo">RUDRA ENTERPRISES</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+<!-- HOME -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>Building Your Dreams.<br>
+        <span>Creating Your Future.</span></h1>
+        <p>
+            Welcome to Rudra Enterprises.
+            We deliver reliable construction, quality workmanship
+            and professional building solutions for your dream projects.
+        </p>
+        <a href="#contact" class="btn">Get a Free Enquiry</a>
+        <a href="#services" class="btn">Our Services</a>
+    </div>
+</section>
+<!-- ABOUT -->
+<section id="about">
+    <div class="about">
+        <div class="about-text">
+            <h2>About Rudra Enterprises</h2>
+            <p>
+                Rudra Enterprises is committed to delivering quality
+                construction work with a focus on reliability,
+                workmanship and customer satisfaction.
+            </p>
+            <p>
+                From residential construction to commercial projects
+                and renovation, we aim to turn your vision into reality.
+            </p>
+            <p>
+                <strong>Owner:</strong> Birwal Kumar Yadav
+            </p>
+            <p>
+                Our goal is to build strong structures and lasting
+                relationships with our customers.
+            </p>
+            <a href="#contact" class="btn">Contact Us</a>
+        </div>
+        <div class="about-image">
+            <img
+                src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=900&q=80"
+                alt="Construction work">
+        </div>
+    </div>
+</section>
+<!-- SERVICES -->
+<section class="services" id="services">
+    <h2 class="section-title">Our Services</h2>
+    <p class="section-subtitle">
+        Complete construction solutions under one roof
+    </p>
+    <div class="service-grid">
+        <div class="service-card">
+            <div class="icon"></div>
+            <h3>Residential Construction</h3>
+            <p>House construction and residential building work based on your requirements.</p>
+        </div>
+        <div class="service-card">
+            <div class="icon"></div>
+            <h3>Commercial Construction</h3>
+            <p>Construction services for offices, shops and commercial buildings.</p>
+        </div>
+        <div class="service-card">
+            <div class="icon">🧱</div>
+            <h3>Civil Work</h3>
+            <p>Structural, masonry and other civil construction services.</p>
+        </div>
+        <div class="service-card">
+            <div class="icon"></div>
+            <h3>Renovation & Repair</h3>
+            <p>Building renovation, maintenance and repair solutions.</p>
+        </div>
+    </div>
+</section>
+<!-- PROJECTS -->
+<section id="projects">
+    <h2 class="section-title">Our Projects</h2>
+    <p class="section-subtitle">
+        Quality construction and professional workmanship
+    </p>
+    <div class="projects-grid">
+        <div class="project">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80"
+                 alt="Modern residential house">
+            <h3>Residential Buildings</h3>
+        </div>
+        <div class="project">
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80"
+                 alt="Commercial building">
+            <h3>Commercial Projects</h3>
+        </div>
+        <div class="project">
+            <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&q=80"
+                 alt="Construction site">
+            <h3>Civil Construction Work</h3>
+        </div>
+    </div>
+</section>
+<!-- CONTACT -->
+<section class="contact" id="contact">
+    <h2 class="section-title">Let's Build Together</h2>
+    <div class="contact-box">
+        <p>
+            Looking for a reliable construction partner?
+            Contact us today to discuss your project.
+        </p>
+        <p><strong>Business:</strong> Rudra Enterprises</p>
+        <p><strong>Owner:</strong> Birwal Kumar Yadav</p>
+        <p><strong>Phone:</strong> +91 XXXXX XXXXX</p>
+        <p><strong>Email:</strong> your@email.com</p>
+        <p><strong>Location:</strong> Your City, India</p>
+        <br>
+        <a href="tel:+91XXXXXXXXXX" class="btn">
+            Call Now
+        </a>
+        <a href="https://wa.me/91XXXXXXXXXX?text=Hello%20Rudra%20Enterprises%2C%20I%20need%20construction%20services."
+           class="btn">
+            WhatsApp Enquiry
+        </a>
+    </div>
+</section>
+<footer>
+    <p>© 2026 Rudra Enterprises. All Rights Reserved.</p>
+    <p>Owner: Birwal Kumar Yadav | Construction & Civil Works</p>
+</footer>
+</body>
+</html>
